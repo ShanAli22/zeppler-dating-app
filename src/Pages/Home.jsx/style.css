@@ -1,0 +1,93 @@
+.home-page{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    /* flex-direction: column; */
+    background-color: white;
+}
+.home-content{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+   background-color: #f0f3f8;
+    
+}
+.inner-cards{
+    /* margin-top: 3px; */
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    padding: 20px;
+}
+.profile-card-box{
+    width: 30%;
+}
+.map{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding-left: 15px;
+    width: 70%;
+}
+.home-sidebar{
+    width: 20%;
+}
+@media (max-width:1170px)
+{
+     .home-sidebar{
+        display: none;
+    }
+    .home-content{
+        width:100% ;
+       
+    }
+    .inner-cards{
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        width: 100%;
+    }
+    .profile-card-box{
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        
+      
+    }
+    .map{
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-wrap: wrap;
+    }
+   
+    
+} 
+@media (max-width:320px){
+    .map{
+        width:100% ;
+        display: flex;
+        flex-wrap: wrap;
+    
+    }
+}
+@media (max-width:580px){
+    .map{
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+
+    }
+}
+
+@media screen and  (max-width:425px){
+    .home-sidebar{
+        width: 200px;
+       
+
+    }
+}

@@ -1,0 +1,54 @@
+
+.frnds-card{
+    background-color: black;
+    border-radius: 20px;
+    color:white;
+    width: 25%;
+    height:40%;
+    overflow: none;
+  
+
+
+}
+.imagess{
+    width: 100% ;
+    height: 100% !important;
+    overflow: hidden;
+    border-radius: 20px;
+    opacity: 0.6;
+}
+.name-location {
+    display: flex;
+    font-size:10px;
+    color:white;
+    margin-top: -40px;
+    padding-left: 10px;
+    font-family: Inter, sans-serif;
+    position: absolute;
+
+}
+.location-in{
+    display: flex;
+    padding-left:10px ;
+    gap:2px;
+    font-size:10px;
+    color: white;
+
+    
+}
+@media (max-width:1170px){
+    .frnds-card{
+      width: 250px;
+      height: 275px;
+
+    }
+}
+
+@media (max-width:580px){
+    .frnds-card{
+      width: 350px;
+      height: 300px;
+      align-items: center;
+
+    }
+}

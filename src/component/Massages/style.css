@@ -1,0 +1,317 @@
+.massage-main{
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+.massage-Slidebar{
+
+    width: 20%;
+    height: 100%;
+    display: flex;
+}
+.massage-header{
+    width: 80%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Inter, sans-serif;
+}
+.massages-content{
+    background-color: rgb(240,243,248);
+    width: 100%;
+    height: 100%;
+    font-family: Inter, sans-serif;
+}
+.heading-massage{
+    padding: 10px;
+    font-family: Inter, sans-serif;
+
+}
+.massage-map{
+    height:100%;
+    width: 100%;
+    padding: 10px;
+}
+.massage-map span{
+    display: flex;
+     text-align: center;
+     align-items: center;
+     font-size: 14px;
+     padding: 7px;
+     padding-left:30px;
+     font-family: Inter, sans-serif;
+    
+}
+.main-massage-container{
+    height: 60% !important;
+    width: 100%;
+    display: flex;
+}
+.massage-list{
+    margin: 15px;
+    background-color:white;
+    width:40%;
+    height:80% !important;
+    border-radius: 15px !important;
+    font-family: Inter, sans-serif;
+}
+.massage-list-header{
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+
+
+}
+.massage-list-header::before{
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    background:rgb(225,219,219);
+    left: 0;
+    bottom: -5px;
+
+}
+.massage{
+    font-size: 12px;
+    font-weight: bold;
+    font-family:Inter, sans-serif ;
+
+
+}
+.all-list-tab{
+    font-size:12px;
+    font-family:Inter, sans-serif ;
+    display: flex;
+}
+.all-list-tab span{
+   padding: 5px;
+
+}
+
+
+
+
+
+.image-map {
+    padding:10px;
+    display: flex;
+    flex-direction: column;
+    height:200px;
+    width:100%;
+
+ 
+}
+/* .image-map span{
+
+
+} */
+.chat-massagge {
+ width: 70%;
+ height: 90%;
+ padding: 15px;
+ border-radius: 20px;
+
+}
+.chat-header{
+    width: 100%;
+    height:100%;
+    right: 5px;
+    top: 5px;
+    background-color: white;
+    border-radius: 15px;
+    /* position: relative; */
+}
+
+
+.class-chat-name{
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    font-size: 13px;
+    font-weight:bold ;
+    font-family:Inter, sans-serif;
+     padding-left:20px;
+     gap:30px;
+     position: relative;
+}
+
+.class-chat-name p{
+    color:rgb(227,226,232);
+
+}
+.class-chat-name::before{
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    background:rgb(225,219,219);
+    left: 0;
+    bottom: -5px;
+
+}
+.chat-with-me{
+    background-color:rgb(240,243,248);
+    padding: 10px;
+    margin: 10px;
+    margin-right:400px;
+    border-radius: 15px;
+    font-size: 12px;
+    padding-top: 10px;
+    gap: 5px;
+
+}
+.last-massage{
+    display: flex;
+    width: 100%;
+
+}
+.write-chat{
+    width: 80%;
+    left: 5px;
+    padding: 5px;
+}
+.write-chat input{
+    display: flex;
+    border: none;
+    text-decoration: none;
+    width:100%;
+    padding: 5px; 
+    outline: none;
+}
+.save-chat{
+    margin: 4px;
+    display: flex;
+     background-color:rgb(245,245,250);
+    padding: 1px;
+    align-items: center;
+    border-radius:5px;
+
+}
+.button-send{
+    padding:7px ;
+}
+.send-chat{
+padding: 5px;
+border-radius: 5px;
+width: 80px;
+background-color: rgb(255,176,73);
+border: none;
+border-radius: none;
+}
+
+
+
+
+@media (max-width:1100px){
+    .massage-Slidebar{
+        display: none;
+    }
+    .chat-with-me{
+        background-color:rgb(240,243,248);
+        padding: 10px;
+        margin: 10px;
+        width: 70%;
+        border-radius: 15px;
+        font-size: 14px;
+        padding-top: 10px;
+        gap: 5px;
+    
+    }
+    .massages-content{
+        background-color: rgb(240,243,248);
+        width: 100%;
+        height: 100vh;
+        font-family: Inter, sans-serif;
+      }
+    .massage-Slidebar{
+        display: none;
+    }
+    .massage-header{
+      width: 100%;
+    }
+    .massage-list{
+        width: 40%;
+        height: 900px;
+    }
+}
+        @media (max-width:850px)
+        {
+            .massages-content{
+                background-color: rgb(240,243,248);
+                width: 100%;
+                height: 100%;
+                font-family: Inter, sans-serif;
+              }
+            .massage-Slidebar{
+                display: none;
+            }
+            .massage-header{
+              width: 100%;
+            }
+            .massage-list{
+                width: 97%;
+                height: 970px;
+            }
+            .main-massage-container{
+                display: flex;
+                flex-direction: column;
+            }
+            .chat-massagge{
+                display: flex;
+                margin-top: 60px;;
+                flex-direction: column;
+                border-radius: 20px;
+                width: 100%;
+                height: 97%;
+            }
+            .chat-with-me{
+                background-color:rgb(240,243,248);
+                padding: 10px;
+                margin: 10px;
+                width: 70%;
+                border-radius: 15px;
+                font-size: 14px;
+                padding-top: 10px;
+                gap: 5px;
+            
+            }
+        }
+        @media (max-width:620px){
+            .massages-content{
+                background-color: rgb(240,243,248);
+                width: 100%;
+                height: 100vh;
+                font-family: Inter, sans-serif;
+        }
+        .chat-massagge{
+            display: flex;
+            margin-top: 60px;;
+            flex-direction: column;
+            border-radius: 20px;
+            width: 100%;
+            height: 90%;
+            padding: 10px;
+        }
+        .chat-with-me{
+            background-color:rgb(240,243,248);
+            padding: 10px;
+            margin: 30px;
+            width: 70%;
+            /* margin-right:400px; */
+            border-radius: 15px;
+            font-size: 14px;
+            padding-top: 10px;
+            gap: 5px;
+        
+        }
+    }
+   
+
+
+
+
+
+
+
